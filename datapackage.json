@@ -1,0 +1,266 @@
+{
+  "name": "dados_apoio_loa",
+  "title": "Tabelas auxiliares de apoio à geração dos volumes da LOA e do PPAG do exercício 2027",
+  "resources": [
+    {
+      "name": "demonstrativo_despesas_obrigatorias",
+      "type": "table",
+      "path": "data/demonstrativo_despesas_obrigatorias.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:f67fd79c5b5f8f9c6abe53953462059b1c78bdcc122b5fe37e1aaae015300a11",
+      "bytes": 3703,
+      "fields": 9,
+      "rows": 31,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "poder_desc",
+            "type": "string",
+            "title": "Poder Unidade Orçamentária - Descrição",
+            "description": "Descrição do Poder no qual a unidade orçamentária está incluída:\nLesgislativo, Judiciário, Executivo, Ministério Público.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "especificacao",
+            "type": "string",
+            "title": "Especificação",
+            "description": "Especificação.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "nivel",
+            "type": "string",
+            "title": "Nível",
+            "description": "Nível hierárquico.\n"
+          },
+          {
+            "name": "vlr_despesa_ano1",
+            "type": "string",
+            "title": "Valor Despesa Ano de Referência + 1 (R$)",
+            "description": "Valor, em reais, da despesa no ano de referência + 1.\n"
+          },
+          {
+            "name": "vlr_percentual_ano1",
+            "type": "string",
+            "title": "Percentual Despesa Ano de Referência + 1 (%)",
+            "description": "Participação percentual da despesa no total no ano de referência + 1.\n"
+          },
+          {
+            "name": "vlr_despesa_ano2",
+            "type": "string",
+            "title": "Valor Despesa Ano de Referência + 2 (R$)",
+            "description": "Valor, em reais, da despesa no ano de referência + 2.\n"
+          },
+          {
+            "name": "vlr_percentual_ano2",
+            "type": "string",
+            "title": "Percentual Despesa Ano de Referência + 2 (%)",
+            "description": "Participação percentual da despesa no total no ano de referência + 2.\n"
+          },
+          {
+            "name": "vlr_despesa_ano3",
+            "type": "string",
+            "title": "Valor Despesa Ano de Referência + 3 (R$)",
+            "description": "Valor, em reais, da despesa no ano de referência + 3.\n"
+          },
+          {
+            "name": "vlr_percentual_ano3",
+            "type": "string",
+            "title": "Percentual Despesa Ano de Referência + 3 (%)",
+            "description": "Participação percentual da despesa no total no ano de referência + 3.\n"
+          }
+        ]
+      }
+    },
+    {
+      "name": "desc_base_legal_demonstrativos",
+      "type": "table",
+      "path": "data/desc_base_legal_demonstrativos.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "encoding": "utf-8",
+      "hash": "sha256:8f19e53d3d46703a26bb98f399b796a1a06e320418fda98e52d0caf629adb1ac",
+      "bytes": 6165,
+      "fields": 3,
+      "rows": 30,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "tabela_volume1_nome",
+            "type": "string",
+            "title": "Tabela Volume 1 - Nome",
+            "description": "Nome da tabela do Volume 1 da LOA.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "tabela_volume1_desc",
+            "type": "string",
+            "title": "Tabela Volume 1 - Descrição",
+            "description": "Descrição da tabela do Volume 1 da LOA.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "legislacao",
+            "type": "string",
+            "title": "Legislação",
+            "description": "Base legal.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ffp_acoes",
+      "type": "table",
+      "path": "data/ffp_acoes.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "encoding": "utf-8",
+      "hash": "sha256:a6a795e429449a784eb21b9f1e6564c7a24c451353d169908934517b58abe0b0",
+      "bytes": 2882,
+      "fields": 3,
+      "rows": 59,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "uo_cod",
+            "type": "number",
+            "title": "Unidade Orçamentária - Código",
+            "description": "Código representativo da unidade orçamentária.\n"
+          },
+          {
+            "name": "acao_cod",
+            "type": "number",
+            "title": "Ação - Código",
+            "description": "Código identificador do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental (atividade).\n",
+            "missingValues": [
+              "0",
+              ""
+            ]
+          },
+          {
+            "name": "acao_desc",
+            "type": "string",
+            "title": "Ação - Descrição",
+            "description": "Descrição do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ficha_tecnica",
+      "type": "table",
+      "path": "data/ficha_tecnica.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "encoding": "utf-8",
+      "hash": "sha256:fba469e8c5c9a0d8d0baf3f7fa6620129a971b9009d034d267a4df59d0046a22",
+      "bytes": 744,
+      "fields": 3,
+      "rows": 9,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "servidor_nome",
+            "type": "string",
+            "title": "Servidor - Nome",
+            "description": "Nome do servidor.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "servidor_cargo",
+            "type": "string",
+            "title": "Servidor - Cargo",
+            "description": "Cargo do servidor.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "ordem",
+            "type": "number",
+            "title": "Ordem",
+            "description": "Ordem de exibição.\n"
+          }
+        ]
+      }
+    },
+    {
+      "name": "memoria_calculo",
+      "type": "table",
+      "path": "data/memoria_calculo.xlsx",
+      "scheme": "file",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ACAO_COD",
+            "type": "number",
+            "title": "Ação - Código",
+            "description": "Código identificador do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental (atividade).\n",
+            "missingValues": [
+              "0",
+              ""
+            ],
+            "target": "acao_cod"
+          },
+          {
+            "name": "ACAO_DESC",
+            "type": "string",
+            "title": "Ação - Descrição",
+            "description": "Descrição do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental.\n",
+            "constraints": {
+              "maxLength": 500
+            },
+            "target": "acao_desc"
+          }
+        ]
+      }
+    }
+  ],
+  "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
+  "updated_at": "2026-12-03T13:02:20"
+}
