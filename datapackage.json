@@ -41,45 +41,75 @@
           },
           {
             "name": "nivel",
-            "type": "string",
+            "type": "integer",
             "title": "Nível",
-            "description": "Nível hierárquico.\n"
+            "description": "Nível hierárquico.\n",
+            "constraints": {
+              "minimum": 0
+            }
           },
           {
             "name": "vlr_despesa_ano1",
-            "type": "string",
+            "type": "number",
             "title": "Valor Despesa Ano de Referência + 1 (R$)",
-            "description": "Valor, em reais, da despesa no ano de referência + 1.\n"
+            "description": "Valor, em reais, da despesa no ano de referência + 1.\n",
+            "constraints": {
+              "minimum": 0
+            },
+            "decimalChar": ","
           },
           {
             "name": "vlr_percentual_ano1",
-            "type": "string",
+            "type": "number",
             "title": "Percentual Despesa Ano de Referência + 1 (%)",
-            "description": "Participação percentual da despesa no total no ano de referência + 1.\n"
+            "description": "Participação percentual da despesa no total no ano de referência + 1.\n",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            },
+            "decimalChar": ","
           },
           {
             "name": "vlr_despesa_ano2",
-            "type": "string",
+            "type": "number",
             "title": "Valor Despesa Ano de Referência + 2 (R$)",
-            "description": "Valor, em reais, da despesa no ano de referência + 2.\n"
+            "description": "Valor, em reais, da despesa no ano de referência + 2.\n",
+            "constraints": {
+              "minimum": 0
+            },
+            "decimalChar": ","
           },
           {
             "name": "vlr_percentual_ano2",
-            "type": "string",
+            "type": "number",
             "title": "Percentual Despesa Ano de Referência + 2 (%)",
-            "description": "Participação percentual da despesa no total no ano de referência + 2.\n"
+            "description": "Participação percentual da despesa no total no ano de referência + 2.\n",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            },
+            "decimalChar": ","
           },
           {
             "name": "vlr_despesa_ano3",
-            "type": "string",
+            "type": "number",
             "title": "Valor Despesa Ano de Referência + 3 (R$)",
-            "description": "Valor, em reais, da despesa no ano de referência + 3.\n"
+            "description": "Valor, em reais, da despesa no ano de referência + 3.\n",
+            "constraints": {
+              "minimum": 0
+            },
+            "decimalChar": ","
           },
           {
             "name": "vlr_percentual_ano3",
-            "type": "string",
+            "type": "number",
             "title": "Percentual Despesa Ano de Referência + 3 (%)",
-            "description": "Participação percentual da despesa no total no ano de referência + 3.\n"
+            "description": "Participação percentual da despesa no total no ano de referência + 3.\n",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            },
+            "decimalChar": ","
           }
         ]
       }
@@ -156,7 +186,12 @@
             "name": "uo_cod",
             "type": "number",
             "title": "Unidade Orçamentária - Código",
-            "description": "Código representativo da unidade orçamentária.\n"
+            "description": "Código representativo da unidade orçamentária.\n",
+            "constraints": {
+              "required": true,
+              "minimum": 1000,
+              "maximum": 9999
+            }
           },
           {
             "name": "acao_cod",
@@ -166,7 +201,11 @@
             "missingValues": [
               "0",
               ""
-            ]
+            ],
+            "constraints": {
+              "minimum": 1000,
+              "maximum": 9999
+            }
           },
           {
             "name": "acao_desc",
@@ -221,7 +260,11 @@
             "name": "ordem",
             "type": "number",
             "title": "Ordem",
-            "description": "Ordem de exibição.\n"
+            "description": "Ordem de exibição.\n",
+            "constraints": {
+              "unique": true,
+              "minimum": 1
+            }
           }
         ]
       }
@@ -234,33 +277,9 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "ACAO_COD",
-            "type": "number",
-            "title": "Ação - Código",
-            "description": "Código identificador do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental (atividade).\n",
-            "missingValues": [
-              "0",
-              ""
-            ],
-            "target": "acao_cod"
-          },
-          {
-            "name": "ACAO_DESC",
-            "type": "string",
-            "title": "Ação - Descrição",
-            "description": "Descrição do conjunto de operações, limitadas no tempo (projeto) ou realizadas de modo contínuo e permanente (atividade)\ndos quais resulta um produto final (projeto) ou necessárias à manutenção da ação governamental.\n",
-            "constraints": {
-              "maxLength": 500
-            },
-            "target": "acao_desc"
-          }
-        ]
-      }
+      "schema": "schemas/memoria_calculo.yaml"
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-03T14:00:25"
+  "updated_at": "2026-12-04T16:06:57"
 }
