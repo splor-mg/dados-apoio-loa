@@ -277,9 +277,20 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "schema": "schemas/memoria_calculo.yaml"
+      "schema": {
+        "fields": [
+          {
+            "name": "ACAO_COD",
+            "type": "number"
+          },
+          {
+            "name": "ACAO_DESC",
+            "type": "string"
+          }
+        ]
+      }
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-09T07:22:43"
+  "updated_at": "2026-12-09T07:33:18"
 }
