@@ -120,7 +120,7 @@
       "path": "data/desc_base_legal_demonstrativos.csv",
       "scheme": "file",
       "format": "csv",
-      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mediatype": "text/csv",
       "encoding": "utf-8",
       "hash": "sha256:8f19e53d3d46703a26bb98f399b796a1a06e320418fda98e52d0caf629adb1ac",
       "bytes": 6165,
@@ -169,7 +169,7 @@
       "path": "data/ffp_acoes.csv",
       "scheme": "file",
       "format": "csv",
-      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mediatype": "text/csv",
       "encoding": "utf-8",
       "hash": "sha256:a6a795e429449a784eb21b9f1e6564c7a24c451353d169908934517b58abe0b0",
       "bytes": 2882,
@@ -225,7 +225,7 @@
       "path": "data/ficha_tecnica.csv",
       "scheme": "file",
       "format": "csv",
-      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mediatype": "text/csv",
       "encoding": "utf-8",
       "hash": "sha256:fba469e8c5c9a0d8d0baf3f7fa6620129a971b9009d034d267a4df59d0046a22",
       "bytes": 744,
@@ -292,5 +292,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-09T07:33:18"
+  "updated_at": "2026-12-09T07:46:48"
 }
