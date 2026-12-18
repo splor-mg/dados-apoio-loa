@@ -1,4 +1,4 @@
-poder_desc,especificacao,nivel,vlr_despesa_ano1,vlr_percentual_ano1,vlr_despesa_ano2,vlr_percentual_ano2,vlr_despesa_ano3,vlr_percentual_ano3
+poder_desc,especificacao,nivel,vl_despesa_ano1,vl_percentual_ano1,vl_despesa_ano2,vl_percentual_ano2,vl_despesa_ano3,vl_percentual_ano3
 CONSOLIDADO,CONSOLIDADO,0,154297412091,100,"161941650435,546",100,"169332720109,803",100
 CONSOLIDADO,Despesas Primarias,1,146569867144,"94,9917857712075","152925069058,046","94,4322036034277","159640972820,328","94,2765064642023"
 CONSOLIDADO,Obrigatorias,2,125880907061,"81,5832912264006","131184016295,395","81,0069651276078","136727541538,814","80,7449035544659"

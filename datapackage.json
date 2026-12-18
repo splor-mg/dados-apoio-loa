@@ -10,8 +10,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:30a8ebcb6cfa41220d631aef8939c9a69306c46daa225d3619f9bc785bd17098",
-      "bytes": 3710,
+      "hash": "sha256:2158e3bac08e1c26676cb8ecb44b71fc910ee31722e7be74691847a94b7e084d",
+      "bytes": 3704,
       "fields": 9,
       "rows": 31,
       "dialect": {
@@ -49,7 +49,7 @@
             }
           },
           {
-            "name": "vlr_despesa_ano1",
+            "name": "vl_despesa_ano1",
             "type": "number",
             "title": "Valor Despesa Ano de Referência + 1 (R$)",
             "description": "Valor, em reais, da despesa no ano de referência + 1.\n",
@@ -59,7 +59,7 @@
             "decimalChar": ","
           },
           {
-            "name": "vlr_percentual_ano1",
+            "name": "vl_percentual_ano1",
             "type": "number",
             "title": "Percentual Despesa Ano de Referência + 1 (%)",
             "description": "Participação percentual da despesa no total no ano de referência + 1.\n",
@@ -70,7 +70,7 @@
             "decimalChar": ","
           },
           {
-            "name": "vlr_despesa_ano2",
+            "name": "vl_despesa_ano2",
             "type": "number",
             "title": "Valor Despesa Ano de Referência + 2 (R$)",
             "description": "Valor, em reais, da despesa no ano de referência + 2.\n",
@@ -80,7 +80,7 @@
             "decimalChar": ","
           },
           {
-            "name": "vlr_percentual_ano2",
+            "name": "vl_percentual_ano2",
             "type": "number",
             "title": "Percentual Despesa Ano de Referência + 2 (%)",
             "description": "Participação percentual da despesa no total no ano de referência + 2.\n",
@@ -91,7 +91,7 @@
             "decimalChar": ","
           },
           {
-            "name": "vlr_despesa_ano3",
+            "name": "vl_despesa_ano3",
             "type": "number",
             "title": "Valor Despesa Ano de Referência + 3 (R$)",
             "description": "Valor, em reais, da despesa no ano de referência + 3.\n",
@@ -101,7 +101,7 @@
             "decimalChar": ","
           },
           {
-            "name": "vlr_percentual_ano3",
+            "name": "vl_percentual_ano3",
             "type": "number",
             "title": "Percentual Despesa Ano de Referência + 3 (%)",
             "description": "Participação percentual da despesa no total no ano de referência + 3.\n",
@@ -292,5 +292,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-16T10:40:18"
+  "updated_at": "2026-12-18T13:11:55"
 }
